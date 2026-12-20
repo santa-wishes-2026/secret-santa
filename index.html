@@ -135,6 +135,17 @@
   .wish.big .icon { font-size: 90px; animation: sway 3s ease-in-out infinite; }
   .wish.big h3 { font-size: 2rem; font-family: 'Mountains of Christmas', cursive; }
   .wish.big p { font-size: 1.15rem; }
+  .grinch {
+    width: min(260px, 70vw); display: block; margin: 0 auto;
+    filter: drop-shadow(0 0 30px rgba(124,179,66,.5));
+    animation: sneak 3s ease-in-out infinite; transform-origin: 50% 100%;
+  }
+  @keyframes sneak { 0%,100% { transform: rotate(-5deg) } 50% { transform: rotate(5deg) translateY(-6px) } }
+  .grinch .brow { animation: brow 1.6s ease-in-out infinite; }
+  @keyframes brow { 0%,70%,100% { transform: none } 80% { transform: translateY(-5px) } }
+  .grinch .pupil { animation: look 4s ease-in-out infinite; }
+  @keyframes look { 0%,40% { transform: none } 50%,90% { transform: translateX(-8px) } }
+  .grinch-text { color: #9ccc65; text-shadow: 0 0 20px rgba(124,179,66,.6); margin-top: 20px; }
   .nav { display: flex; justify-content: center; gap: 14px; margin-top: 10px; }
   .btn.ghost { background: rgba(255,255,255,.12); color: var(--snow); box-shadow: none; border: 1px solid rgba(255,255,255,.3); }
   .btn[hidden] { display: none; }
@@ -251,6 +262,33 @@
     <div class="page"><h2>Wishing You…</h2><div class="wish big"><span class="icon">🌟</span><h3>Success</h3><p>Every goal reached and every dream a little closer.</p></div></div>
     <div class="page"><h2>Wishing You…</h2><div class="wish big"><span class="icon">☮️</span><h3>Peace</h3><p>Calm days, restful nights and a heart at ease.</p></div></div>
     <div class="page"><h2>Wishing You…</h2><div class="wish big"><span class="icon">🍀</span><h3>Luck</h3><p>Good fortune and happy surprises around every corner.</p></div></div>
+
+    <div class="page grinch-page">
+      <svg class="grinch" viewBox="0 0 220 240" aria-label="A sneaky green Grinch-like creature grinning">
+        <!-- santa hat -->
+        <path d="M58 78 Q90 8 150 22 Q190 34 196 70 L172 66 Q160 44 132 46 Q100 50 86 80 Z" fill="#d62839"/>
+        <circle cx="196" cy="74" r="13" fill="#fff"/>
+        <rect x="46" y="70" width="128" height="22" rx="11" fill="#fff"/>
+        <!-- head with fur tufts -->
+        <path d="M44 96 Q30 120 40 150 Q34 162 46 168 Q56 206 110 214 Q164 206 174 168 Q186 162 180 150 Q190 120 176 96 Z" fill="#7cb342"/>
+        <path d="M44 150 l-14 6 l12 4 M176 150 l14 6 l-12 4 M100 214 l10 14 l10 -14" stroke="#5a8f2c" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <!-- eyebrows -->
+        <path class="brow" d="M60 112 Q78 98 100 118" stroke="#3e6b1f" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <path class="brow" d="M160 112 Q142 98 120 118" stroke="#3e6b1f" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <!-- eyes -->
+        <ellipse cx="82" cy="128" rx="15" ry="10" fill="#ffd60a"/>
+        <ellipse cx="138" cy="128" rx="15" ry="10" fill="#ffd60a"/>
+        <circle class="pupil" cx="86" cy="129" r="5" fill="#b5171f"/>
+        <circle class="pupil" cx="142" cy="129" r="5" fill="#b5171f"/>
+        <!-- nose -->
+        <path d="M104 146 Q110 152 116 146" stroke="#3e6b1f" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <!-- sly grin -->
+        <path d="M58 160 Q72 196 110 190 Q150 194 166 154 Q150 176 110 176 Q76 178 58 160 Z" fill="#2d4a15"/>
+        <path d="M70 168 Q110 184 154 164" stroke="#fffbe6" stroke-width="5" fill="none" stroke-linecap="round"/>
+      </svg>
+      <h2 class="grinch-text">You will never know me…</h2>
+      <p class="intro">Hehe 😏 Your Secret Santa's identity stays a secret!</p>
+    </div>
 
     <div class="page">
       <div class="newyear">
